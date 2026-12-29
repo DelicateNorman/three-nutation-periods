@@ -1,0 +1,7 @@
+side 1 leaves 251 max depth 19 [('H4', 35), ('N3', 20), ('N4', 23), ('S4', 10), ('mix', 11), ('variation', 152)]
+side -1 leaves 218 max depth 21 [('G0', 23), ('G1', 33), ('V', 12), ('mix', 12), ('pair', 6), ('variation', 132)]
+side 1 leaves 251 max depth 19 [('H4', 35), ('N3', 20), ('N4', 23), ('S4', 10), ('mix', 11), ('variation', 152)]
+side -1 leaves 218 max depth 21 [('G0', 23), ('G1', 33), ('V', 12), ('mix', 12), ('pair', 6), ('variation', 132)]
+Compatible ternary sign strings tested with all masks 13
+Open edge, internal seams and 18 coordinate substitutions passed
+Inexact quotient, premature stop and invalid uses of the pair rejected

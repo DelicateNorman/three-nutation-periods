@@ -1,0 +1,13 @@
+# Research record
+
+29 December 2026, UTC. OpenAI Codex (gpt-6.3-astra high) with parallel checks, Python, python-flint, NumPy, SymPy, Ruff, Pandoc, TeX Live and Poppler.
+
+The starting point was the sufficient exclusion criterion of [our proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/14318), Sections 1–4 and 9. Its grid test gave an upper bound of three throughout the sample. The question concerned all positive parameters.
+
+* Around 23:20–23:28. Shifted to the potential minimum. Investigated coefficient signs and simultaneous real-root conditions, including Hermite minors. Descartes' rule alone left candidate regions. Dividing out endpoint powers and changing the positive coordinates simplified the constraints.
+* Around 23:28–23:34. Tried additional inequalities from the discriminants of derivative polynomials and from centered moments. A positive combination of two moment expressions helped at a corner. The remaining boxes approached the negative pole. Inspection of the boundary factors indicated cancellation on a line in parameter space.
+* Around 23:34–23:37. Divided out the boundary zero, then combined the result with the cubic-index coefficient. Two further polynomial quotients give a disjunction independent of the sign of a boundary multiplier. Used floating point subdivision to select a short list of tests. Corrected the range of indices for the conditional tests during exploration. These searches certify no signs.
+* Around 23:37–23:46. Rebuilt the proof from scratch in two implementations. One uses symbolic composition and reversal of coefficient lines. A separate check translates the quartic first and uses binomial matrices and an explicit stack. In particular an interior split must retain the point with local coordinate zero. Both programs use half-open domains and require a nonzero active coefficient on every accepted strict sign test. Both generate the same exclusion counts, including the six boxes that require the final pair. Tested all compatible coefficient sign strings with every mask of known signs, a failed exact division, premature termination and invalid conditional exclusions.
+* Final preparation. Included the earlier analytic reduction and the limiting sharpness argument for readability. Rechecked the roles of the zeros of the scalar denominator, the scaling of the energy derivative and the polynomial root multiplicities. The argument gives a maximum count. It does not classify the parameter regions of each possible count.
+
+The JSON lines are selected technical excerpts with UTC file modification times. They include parts of superseded experiments. The two finished calculations are self-contained.
